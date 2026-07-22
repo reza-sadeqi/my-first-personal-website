@@ -1,2 +1,1 @@
-# my-first-personal-website
-A simple personal portfolio website showcasing my early web development and my sport skills.
+> This is one of my earliest web development projects and represents the beginning of my journey as a Front-End Developer.
